@@ -1,0 +1,56 @@
+managed implementation in class zbp_cds_i_emp unique;
+strict ( 2 );
+
+define behavior for Zcds_I_Emp //alias <alias_name>
+persistent table ztab_emp
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) Saleorder;
+
+
+  static action ExcelUpload deep parameter ZRK_D_UPLOAD_EXCEL_UK ;
+  mapping for ztab_emp {
+          Saleorder = saleorder;
+          Saleordermessgage = saleordermessgage;
+          Deliverydocument = deliverydocument;
+            Deliverydocumentmessage = deliverydocumentmessage;
+          Pgidonestatus = pgidonestatus;
+          Billingdocument = billingdocument;
+          Billingdocumentmessage = billingdocumentmessage;
+
+
+
+
+}
+
+}
+
+//managed implementation in class zbp_cds_i_emp unique;
+//strict ( 2 );
+//
+//define behavior for Zcds_I_Emp //alias <alias_name>
+//persistent table ztab_emp
+//lock master
+//authorization master ( instance )
+////etag master <field_name>
+//{
+//  create ( authorization : global );
+//  update;
+//  delete;
+//  field ( readonly ) DocumentNumber,DocumentTYpe;
+//
+//
+//  static action ExcelUpload deep parameter ZRK_D_UPLOAD_EXCEL_UK ;
+//  mapping for ztab_emp {
+//          DocumentNumber = document_number;
+//          DocumentTYpe = document_type;
+//          Message = message;
+//          DeliveryDocument = delivery_document;
+//          DeliveryDocumentMessage = delivery_document_message;
+//  }
+//}

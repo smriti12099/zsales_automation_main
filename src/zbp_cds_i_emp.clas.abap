@@ -1,0 +1,9 @@
+CLASS zbp_cds_i_emp DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zcds_i_emp.
+protected section.
+private section.
+ENDCLASS.
+
+
+
+CLASS ZBP_CDS_I_EMP IMPLEMENTATION.
+ENDCLASS.
